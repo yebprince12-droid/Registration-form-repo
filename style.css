@@ -1,0 +1,183 @@
+body{
+   background-color:#66b39c;
+}
+.customer-login{
+    background-color: aliceblue;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    margin: auto;
+    margin-top: 150px;
+   
+    box-shadow: 0 0 6px 1px #5b9a8b;
+    border-radius: 4px;
+}
+.login-button{
+    display: block;
+    margin-top: 25px;
+    width: 250px;
+    height: 35px;
+    margin-left: 25px;
+    padding: auto;
+    color: white;
+    background-color: #368372;
+    border: none;
+    border-radius: 2px;
+    box-shadow: 0 0 2px #5b9a8b;
+    cursor: pointer;
+}
+.login-button:hover{
+    background-color: #51a08f;
+}
+.login-button:active{
+    background-color: #5b9a8b;
+}
+.login-h2{
+    margin-top: 0px;
+    padding: 8%;
+    color: white;
+    background-color: #5b9a8b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 4px 4px 0 0;
+}
+.login-form{
+    margin-bottom: 12px;
+    width: 210px;
+    height: 30px;
+    border: 0.5px solid rgb(199, 197, 197);
+    display: block;
+    margin-left: 60px;
+    border-radius: 0 5px 5px 0 ;
+}
+.login-form::placeholder{
+    padding-left: 7px;
+}
+.login-p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+a{
+    text-decoration: none;
+    color: #5b9a8b;
+}
+a:visited{
+    color: #0b221d;
+}
+a:hover{
+    color:#25443b;
+    text-decoration: underline;
+}
+a:active{
+ color: #5b9a8b;
+ text-decoration: none;
+}
+#id-icon{
+    height: 34px;
+    width: 35px;
+object-fit: contain;
+background-color: #5b9a8b;
+display: flex;
+position: absolute;
+margin-left: 30px;
+border-radius: 2px 0 0 2px;
+}
+#password-icon{
+    height: 34px;
+    width: 35px;
+object-fit: contain;
+background-color: #5b9a8b;
+display: flex;
+position: absolute;
+margin-left: 30px;
+border-radius: 2px 0 0 2px;
+}
+.registration-container{
+    background-color: whitesmoke;
+    height: 390px;
+    width: 320px;
+    text-align: center;
+    margin: auto;
+    margin-top: 150px;
+    border-radius: 2px;
+    box-shadow: 0 0 5px #42685f;
+}
+.registration-input{
+    display: block;
+    margin-bottom: 10px;
+    width: 230px;
+    height: 30px;
+    margin-left: 60px;
+    border-radius: 0 5px 5px 0;
+    border: none;
+    border: 0.1px solid #5b9a8b;
+    
+}
+.registration-h2{
+    padding: 7%;
+    color: white;
+    background-color: #5b9a8b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 1px 1px 0 0;
+    margin-bottom: 35px;
+}
+#register-button{
+    display: block;
+    margin-top: 20px;
+    width: 280px;
+    height: 40px;
+    margin-left: 20px;
+    background-color: #49887b;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    box-shadow: 0 0 2px #5b9a8b;
+    cursor: pointer;
+}
+#register-button:hover{
+    background-color: #5b9a8b;
+}
+#regrister-button:active{
+    background-color: #49887b;
+}
+.gender-label{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    font-size: 20px;
+}
+input[type="radio"]{
+    cursor: pointer;
+    margin-top: 12px;
+}
+.registration-input:focus{
+    outline: 1px solid #5b9a8b;
+}
+#register-id-icon{
+  height: 34px;
+    width: 34px;
+object-fit: contain;
+background-color: #5b9a8b;
+display: flex;
+position: absolute;
+margin-left: 26px;
+border-radius: 2px 0 0 2px;
+}
+#register-password-icon{
+   height: 34px;
+    width: 34px;
+object-fit: contain;
+background-color: #5b9a8b;
+display: flex;
+position: absolute;
+margin-left: 26px;
+border-radius: 2px 0 0 2px;
+}
+#register-name-icon{
+    height: 34px;
+    width: 34px;
+object-fit: contain;
+background-color: #5b9a8b;
+display: flex;
+position: absolute;
+margin-left: 26px;
+border-radius: 2px 0 0 2px;
+}
