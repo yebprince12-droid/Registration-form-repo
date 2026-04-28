@@ -3,25 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Registration Form</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form action="#">
     <div class="registration-container">
         <h2 class="registration-h2">Registration</h2>
-        <img src="assets/id.png" alt="" id="register-id-icon">
-        <input type="email" class="registration-input" placeholder="Email">
+        <img src="assets/email2-icon.png" alt="" id="register-id-icon">
+        <input type="email" class="registration-input" placeholder="Email" required>
         <img src="assets/id.png" alt="" id="register-name-icon">
-        <input type="text" class="registration-input" placeholder="Enter Your Full Name" i>
+        <input type="text" class="registration-input" placeholder="Enter Your Full Name" required>
         <img src="assets/password.png" alt="" id="register-password-icon">
-        <input type="password" class="registration-input" placeholder="Password" min="6" max="12">
+        <input type="password" class="registration-input" placeholder="Password" min="6" max="12" required>
+        <span>Gender: </span>
         <label for="male" class="gender-label">Male</label>
-        <input type="radio" name="gender" id="male" value="male">
+        <input type="radio" name="gender" id="male" value="male" required>
         <label for="female" class="gender-label">Female</label>
-        <input type="radio" name="gender" id="female" value="female">
+        <input type="radio" name="gender" id="female" value="female" required>
         <button type="submit" id="register-button">Register</button>
-        <p>Already have an account? <a>Login now</a></p>
+        <p id="registration-p">Already have an account? <a href="login.html" target="_blank">Login now</a></p>
         </form>
     </div>
 </body>

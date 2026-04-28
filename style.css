@@ -44,7 +44,7 @@ body{
     margin-bottom: 12px;
     width: 210px;
     height: 30px;
-    border: 0.5px solid rgb(199, 197, 197);
+    border: 0.5px solid #49887b;
     display: block;
     margin-left: 60px;
     border-radius: 0 5px 5px 0 ;
@@ -137,7 +137,7 @@ border-radius: 2px 0 0 2px;
 #register-button:hover{
     background-color: #5b9a8b;
 }
-#regrister-button:active{
+#register-button:active{
     background-color: #49887b;
 }
 .gender-label{
@@ -180,4 +180,18 @@ display: flex;
 position: absolute;
 margin-left: 26px;
 border-radius: 2px 0 0 2px;
+}
+#registration-p{
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 15px;
+}
+span{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-right: 4px;
+    color: #49887b;
+    font-weight: 500;
+}
+.login-form:focus{
+    outline: 1px solid #5b9a8b;
 }
